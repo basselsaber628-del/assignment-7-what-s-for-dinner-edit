@@ -1,0 +1,4 @@
+ @media (min-width: 992px) {
+      .recipe-card { height: 750px; }
+      .recipe-media { height: 100%; }
+    }
